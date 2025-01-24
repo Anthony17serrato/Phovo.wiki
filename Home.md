@@ -16,3 +16,6 @@ https://github.com/android/architecture-samples/tree/multimodule
 
 ### Kotlin Multiplatform Libraries
 *  https://klibs.io/
+
+#### Firebase for KMP
+https://klibs.io/project/GitLiveApp/firebase-kotlin-sdk
