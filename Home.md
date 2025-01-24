@@ -13,3 +13,6 @@ https://github.com/android/architecture-samples/tree/multimodule
 * Gradle build logic resources:
      * https://github.com/jjohannes/idiomatic-gradle
      * https://developer.squareup.com/blog/herding-elephants/
+
+### Kotlin Multiplatform Libraries
+*  https://klibs.io/
